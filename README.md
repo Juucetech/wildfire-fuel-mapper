@@ -46,7 +46,7 @@ The survey companies mark which points they think are ground. This tool doesn't 
 
 ## Credits
 
-- Project by Nilay Lakhani. The code was written with Claude, an AI model made by Anthropic.
+- Project by Nilay Lakhani.
 - Ground finding is a simplified version of [Pingel, Clarke and McBride (2013)](https://www.scilit.net/publications/2704400b1deda52a7e67f1c40fd218d6).
 - The 2 to 4 m band comes from [Kramer et al. (2014)](https://research.fs.usda.gov/treesearch/49370).
 - Sample scans are from [lidR](https://github.com/r-lidar/lidR).
