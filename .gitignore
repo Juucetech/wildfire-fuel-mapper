@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+samples/
+output/
+.venv/
+.DS_Store
